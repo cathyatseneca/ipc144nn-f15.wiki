@@ -30,9 +30,9 @@ If you miss a test, your mark for that test is automatically 0.  If there was a 
 
 Quizzes will be done in class and are short assessments. If you pass the quiz (50% or higher), you will get 2/2. If you fail the quiz but was in class to do it you will get 1/2. If you weren't in class on the quiz date, you will get 0/2.  Your lowest quiz mark will be dropped.  Thus, you can miss 1 quiz without any penalty.
 
-## Labs
+## Workshop
 
-There are a total of 10 labs for this class. If you are in class on the day of the lab you get 1 mark.  If you complete your lab before the end of the lab period you get 2 more marks for a total of 3/3. If you complete your lab within a week of the lab’s assignment (but after the lab period) you get 1 mark for a total of 2/3.
+There are a total of 10 labs for this class. If you are in class on the day of the lab you get 1 mark.  If you complete your lab before the end of the lab period you get 2 more marks for a total of 3/3. If you complete your workshop within a week of the lab’s assignment (but after the workshop period) you get 1 mark for a total of 2/3.
 
 ## Allowed Materials for Tests/Quizzes and Exams
 
