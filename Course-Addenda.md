@@ -8,7 +8,7 @@
 
 ## Timeline
 
-![timeline](https://scs.senecac.on.ca/~ipc144/pages/timeline.html)
+https://scs.senecac.on.ca/~ipc144/pages/timeline.html
 
 ## My Notes (work in progress)
 
