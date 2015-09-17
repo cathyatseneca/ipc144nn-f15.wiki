@@ -6,6 +6,10 @@
 * twitter: cathyatseneca
 * Webpage:  http://scs.senecac.on.ca/~catherine.leung/
 
+## Timeline
+
+![](https://scs.senecac.on.ca/~ipc144/pages/timeline.html)
+
 ## My Notes (work in progress)
 
 https://www.gitbook.com/book/cathyatseneca/introduction-to-programming-using-c/details
