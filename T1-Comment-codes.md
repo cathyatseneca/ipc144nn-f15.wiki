@@ -1,0 +1,19 @@
+Q3:
+
+Q3:
+
+* A: missing/wrong final calculate of cost -3
+* B: unnecessary code that leads to logical error -3
+* C: cannot redeclare parameters as local variables -1
+* D: use of uninitialized variable/constants as if they had the correct values stored in them -3
+* E: one category of fares not correctly handled -2 per category
+* F: Function does not ask for anything to be printed, so printing anything is wrong.  -3 
+* G: Function gets data through parameters.  Reading data from user is wrong -3
+* H: Severe syntax error  -1
+* I: cannot declare variable that is same name as function
+* J: No loop is needed as you are multiplying by number of cash trips. -2
+* K: need to add to variable to increase value stored.  Cannot just use =. -1
+* L: need && (and) not || (or) -1 each time
+* M: need || (or) not && (and) -1 each time
+* N: Variable is being used wrong semantically.  This is not a logical error or a syntactic error.  program "works".  However, your code changes the meaning of your variable (what is this storage suppose to store) part way which is generally not a good practice.  
+* O: Write a FUNCTION, not a program.  Writing an entire program when only a function is asked for does not meet specifications and is wrong. -1
