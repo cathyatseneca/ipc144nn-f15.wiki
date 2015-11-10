@@ -17,8 +17,13 @@ Q3:
 * N: Variable is being used wrong semantically.  This is not a logical error or a syntactic error.  program "works".  However, your code changes the meaning of your variable (what is this storage suppose to store) part way which is generally not a good practice.  
 * O: Write a FUNCTION, not a program.  Writing an entire program when only a function is asked for does not meet specifications and is wrong. -1
 * P: It's not all trips are tickets or all trips are cash.  It can be a mix. -3
+* Q: an expression like: 6 < age < 16 is a MATH expression but NOT a C expression (will not produce your desired check.  it should be age > 6  && age < 16 instead. -2
 
 Q4
 
 * A Sum is not correctly calculated -3
-* B logical error
+* B logical error (deduction varies depending on severity)
+* C code does not print out sum expression -5
+* D = is assignment, == is equivalence. VERY important in C not to use = when comparing because it is syntactically correct (though semantically wrong)
+* E variable must be initialized to be summed to -1
+* F extra + printed at end of expression -1
