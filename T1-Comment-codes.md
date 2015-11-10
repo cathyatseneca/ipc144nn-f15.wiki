@@ -20,4 +20,5 @@ Q3:
 
 Q4
 
-* A
+* A Sum is not correctly calculated -3
+* B logical error
