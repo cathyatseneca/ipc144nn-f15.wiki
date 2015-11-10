@@ -27,3 +27,6 @@ Q4
 * D = is assignment, == is equivalence. VERY important in C not to use = when comparing because it is syntactically correct (though semantically wrong)
 * E variable must be initialized to be summed to -1
 * F extra + printed at end of expression -1
+* G i + 2 does not change i.  You need to use i+=2 to add 2 to i and store it back into i -1
+* H the final sum in the expression should be printed outside of the loop or it will print more than once -1
+* I odd/even calculations are incomplete BUT there is a working version of summing all. -3 each (deduction might be less for partial solution).
