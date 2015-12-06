@@ -6,4 +6,4 @@
 ## Practice
 
 * [Practice Test 1](https://github.com/cathyatseneca/ipc144-w13/wiki/Practice-test-1)- the [solution to practice test1](https://github.com/cathyatseneca/ipc144-w13/wiki/Solution-to-practice-test1)
-* [Practice Questions](Practice Questions)
+* [Practice Questions](Practice-Questions)
